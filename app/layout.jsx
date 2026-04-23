@@ -69,7 +69,7 @@ export default function RootLayout({ children }) {
                     )}
 
                     {/* Sidebar */}
-                    <aside className={\`sidebar \${sidebarOpen ? 'open' : ''}\`}>
+                    <aside className={`sidebar ${sidebarOpen ? 'open' : ''}`}>
                         <div className="sidebar-header">
                             <div className="logo">
                                 <i className="ph ph-trend-up logo-icon"></i>
@@ -85,10 +85,10 @@ export default function RootLayout({ children }) {
                                     <li key={item.id}>
                                         <Link 
                                             href={item.id} 
-                                            className={\`nav-item \${pathname === item.id ? 'active' : ''}\`}
+                                            className={`nav-item ${pathname === item.id ? 'active' : ''}`}
                                             onClick={() => setSidebarOpen(false)}
                                         >
-                                            <i className={\`ph \${item.icon}\`}></i>
+                                            <i className={`ph ${item.icon}`}></i>
                                             <span>{item.label}</span>
                                         </Link>
                                     </li>
