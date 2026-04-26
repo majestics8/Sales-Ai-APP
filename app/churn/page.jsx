@@ -1,60 +1,32 @@
 "use client"
+import React from 'react';
 
-export default function Churn() {
+export default function ChurnPrediction() {
   return (
-    <div className="fade-in">
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
-            <h2>Risk Assessment</h2>
-            <div style={{ padding: '8px 16px', background: 'rgba(239, 68, 68, 0.1)', color: 'var(--danger)', borderRadius: '8px', fontSize: '0.9rem', fontWeight: 500 }}>
-                12 High Risk Accounts
-            </div>
+    <div className="fade-in" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', height: '80vh', textAlign: 'center' }}>
+      <div style={{ backgroundColor: 'rgba(99, 102, 241, 0.1)', padding: '24px', borderRadius: '50%', marginBottom: '24px' }}>
+        <i className="ph ph-robot" style={{ fontSize: '4rem', color: 'var(--primary)' }}></i>
+      </div>
+      
+      <h1 style={{ fontSize: '2.5rem', marginBottom: '16px', background: 'linear-gradient(90deg, #fff, var(--text-muted))', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+        Churn Prediction
+      </h1>
+      
+      <div className="glass-panel" style={{ padding: '32px', maxWidth: '600px', borderRadius: '16px', border: '1px solid var(--border-color)' }}>
+        <h3 style={{ color: 'var(--text-primary)', marginBottom: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
+          <i className="ph ph-clock-countdown" style={{ color: 'var(--warning)' }}></i>
+          Coming Soon
+        </h3>
+        <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem', lineHeight: '1.6', marginBottom: '24px' }}>
+          We are currently training the underlying Machine Learning models required for highly accurate subscriber churn prediction. 
+        </p>
+        <div style={{ background: 'rgba(0,0,0,0.2)', padding: '16px', borderRadius: '8px', borderLeft: '4px solid var(--primary)', textAlign: 'left' }}>
+           <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+             <strong>Status:</strong> Awaiting ML Model deployment <br/>
+             <strong>ETA:</strong> In Development
+           </p>
         </div>
-
-        <div className="glass-panel" style={{ padding: 0, overflow: 'hidden' }}>
-            <div className="table-responsive">
-                <table>
-                <thead>
-                    <tr>
-                    <th>Customer Name</th>
-                    <th>Risk Probability</th>
-                    <th>Primary Reason</th>
-                    <th>Revenue At Risk</th>
-                    <th>Action</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                    <td style={{ fontWeight: 500 }}>Stark Industries</td>
-                    <td>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                            <div style={{ flex: 1, background: 'rgba(255,255,255,0.1)', height: '6px', borderRadius: '3px' }}>
-                                <div style={{ width: '92%', background: 'var(--danger)', height: '100%', borderRadius: '3px' }}></div>
-                            </div>
-                            <span style={{ color: 'var(--danger)', fontWeight: 'bold' }}>92%</span>
-                        </div>
-                    </td>
-                    <td style={{ color: 'var(--text-muted)' }}>Declining session time</td>
-                    <td style={{ fontWeight: 500 }}>$24,000 /yr</td>
-                    <td><button className="btn-primary" style={{ padding: '6px 12px', fontSize: '0.8rem' }}>Send Offer</button></td>
-                    </tr>
-                    <tr>
-                    <td style={{ fontWeight: 500 }}>Wayne Enterprises</td>
-                    <td>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                            <div style={{ flex: 1, background: 'rgba(255,255,255,0.1)', height: '6px', borderRadius: '3px' }}>
-                                <div style={{ width: '78%', background: 'var(--warning)', height: '100%', borderRadius: '3px' }}></div>
-                            </div>
-                            <span style={{ color: 'var(--warning)', fontWeight: 'bold' }}>78%</span>
-                        </div>
-                    </td>
-                    <td style={{ color: 'var(--text-muted)' }}>Competitor pricing</td>
-                    <td style={{ fontWeight: 500 }}>$18,500 /yr</td>
-                    <td><button className="btn-primary" style={{ padding: '6px 12px', fontSize: '0.8rem' }}>Send Offer</button></td>
-                    </tr>
-                </tbody>
-                </table>
-            </div>
-        </div>
+      </div>
     </div>
   );
 }
